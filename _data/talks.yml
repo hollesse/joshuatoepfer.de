@@ -488,3 +488,50 @@
     In diesem Vortrag klären wir über die typischen Symptome von ADHS auf und geben erste Anhaltspunkte, wie man bei sich selbst mögliche Anzeichen erkennen kann. Außerdem beleuchten wir, wie Teams am besten mit ADHS-betroffenen Kollegen umgehen können, um deren Potenziale voll auszuschöpfen. Abschließend teilen wir konkrete Strategien und Tipps für Softwareentwickler, wie sie mit den Herausforderungen von ADHS besser umgehen und ihre Stärken besser nutzen können. Dieser Vortrag richtet sich an alle, die in der IT arbeiten und mehr über ADHS erfahren wollen — egal, ob als Betroffene oder als Kollegen.'
   source: innoq
   source_url: https://www.innoq.com/de/talks/2027/02/zwischen-hyperfokus-und-prokrastination-leben-und-coden-mit-adhs-bob-2027/
+- date: '2026-03-11'
+  what: 'ADHS in der IT: Vom Chaos zum Code'
+  where: JavaLand 2026
+  city: Rust
+  status: past
+  type: talk
+  duration: 40
+  abstract: 'ADHS ist mehr als nur das Bild des zappeligen Kindes — gerade in der IT-Branche sind viele Erwachsene betroffen, oft ohne es zu wissen. Doch ADHS kann sowohl Fluch als auch Segen sein: Die kreativen Höhenflüge und der tiefe Hyperfokus sind oft genauso präsent wie das chaotische Durcheinander und der ständige Kampf mit Prokrastination.
+
+
+    In diesem Vortrag klären wir über die typischen Symptome von ADHS auf und geben erste Anhaltspunkte, wie man bei sich selbst mögliche Anzeichen erkennen kann. Außerdem beleuchten wir, wie Teams am besten mit ADHS-betroffenen Kollegen umgehen können, um deren Potenziale voll auszuschöpfen. Abschließend teilen wir konkrete Strategien und Tipps für Softwareentwickler, wie sie mit den Herausforderungen von ADHS besser umgehen und ihre Stärken besser nutzen können. Dieser Vortrag richtet sich an alle, die in der IT arbeiten und mehr über ADHS erfahren wollen — egal, ob als Betroffene oder als Kollegen.'
+  source: innoq
+  source_url: https://www.innoq.com/de/talks/2026/03/adhs-in-der-it-vom-chaos-zum-code/
+- date: '2026-03-10'
+  what: 'Four Years, One Ensemble: Challenges, Aha Moments, and True Team Transformation'
+  where: Agile Meets Architecture
+  city: Berlin
+  status: past
+  type: talk
+  duration: 40
+  abstract: 'Ensemble Programming is more than just a way of working – it’s a paradigm shift in team collaboration. In this talk, I’ll share my journey through four years of exclusively working with the Ensemble Programming methodology. Together, we’ll take a behind-the-scenes look: What were my biggest aha moments, and which challenges tested me the most?
+
+
+    I’ll highlight the obvious benefits but also uncover hidden pitfalls, showing how teams – whether newcomers or seasoned pros – can enhance their collaboration. From overcoming initial hurdles to unexpected learning experiences, we’ll explore how this methodology transforms not just code but the team itself. Discover what I’ve learned and what even experienced teams often overlook.
+
+
+    This talk is for anyone curious about Ensemble Programming or already practicing it and seeking fresh insights.'
+  source: innoq
+  source_url: https://www.innoq.com/de/talks/2026/03/four-years-one-ensemble-ama-2026/
+- date: '2025-12-08'
+  what: 'ADHS in der IT: Vom Chaos zum Code'
+  where: IT-Tage
+  city: Frankfurt am Main
+  status: past
+  type: talk
+  duration: 45
+  abstract: 'ADHS ist mehr als nur das Bild des zappeligen Kindes — gerade in der IT-Branche sind viele Erwachsene betroffen, oft ohne es zu wissen.
+
+    Doch ADHS kann sowohl Fluch als auch Segen sein: Die kreativen Höhenflüge und der tiefe Hyperfokus sind oft genauso präsent wie das chaotische Durcheinander und der ständige Kampf mit Prokrastination.
+
+
+    In diesem Vortrag klären wir über die typischen Symptome von ADHS auf und geben erste Anhaltspunkte, wie man bei sich selbst mögliche Anzeichen erkennen kann. Außerdem beleuchten wir, wie Teams am besten mit ADHS-betroffenen Kollegen umgehen können, um deren Potenziale voll auszuschöpfen. Abschließend teilen wir konkrete Strategien und Tipps für Softwareentwickler, wie sie mit den Herausforderungen von ADHS besser umgehen und ihre Stärken besser nutzen können.
+
+
+    Dieser Vortrag richtet sich an alle, die in der IT arbeiten und mehr über ADHS erfahren wollen — egal, ob als Betroffene oder als Kollegen.'
+  source: innoq
+  source_url: https://www.innoq.com/de/talks/2025/12/adhs-in-der-it-it-tage/
